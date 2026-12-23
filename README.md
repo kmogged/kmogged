@@ -25,6 +25,6 @@ is on the PRs and the bodies say so.
 ## Elsewhere
 
 DevOps at an e-commerce company. NixOS fleet upgrades behind load balancer health checks and staged
-rollouts, CI/CD, Terraform. The guard pattern is in `nixos-config`.
+rollouts, CI/CD, Terraform.
 
 resume@jungleshell.com
