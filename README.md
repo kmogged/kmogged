@@ -19,8 +19,7 @@ Needs a reviewer. Builds on x86_64-linux, aarch64-linux, aarch64-darwin.
 
 ## How I work
 
-Agents for boilerplate, review for everything else. Nothing ships that I cannot explain. The label
-is on the PRs and the bodies say so.
+Agent does boilerplate, I review it. I don't ship what I can't explain. The open PR is labeled llm-assisted.
 
 ## Elsewhere
 
