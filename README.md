@@ -1,6 +1,6 @@
 # Kevin Mogged
 
-Infrastructure engineer in Minneapolis. Nixpkgs maintainer since December 2024. NixOS on a
+Nixpkgs maintainer since December 2024. NixOS on a
 production fleet and on my own machines.
 
 ## nixpkgs
