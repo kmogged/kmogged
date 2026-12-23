@@ -14,4 +14,4 @@ I maintain `buckets`.
 
 ## How I work
 
-Agent does boilerplate, I review it. I don't ship what I can't explain. My open PR is labeled llm-assisted.
+Agent does boilerplate, I review it. I don't ship what I can't explain.
