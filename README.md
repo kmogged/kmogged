@@ -1,6 +1,6 @@
 # Kevin Mogged
 
-Nixpkgs maintainer since December 2024. NixOS at work and at home.
+Infrastructure engineer. Nixpkgs maintainer since December 2024. NixOS at work and at home.
 
 Most of my infrastructure work lives in private repositories. My public work is in nixpkgs.
 
