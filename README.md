@@ -27,4 +27,3 @@ is on the PRs and the bodies say so.
 DevOps at an e-commerce company. NixOS fleet upgrades behind load balancer health checks and staged
 rollouts, CI/CD, Terraform.
 
-resume@jungleshell.com
