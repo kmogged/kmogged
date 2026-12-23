@@ -8,8 +8,8 @@ Most of my infrastructure work lives in private repositories. My public work is 
 
 I maintain `buckets`.
 
-- [#346573](https://github.com/NixOS/nixpkgs/pull/346573): buckets, init at 0.75.0 (merged)
-- [#407486](https://github.com/NixOS/nixpkgs/pull/407486): buckets, 0.75.0 → 0.80.0 (merged)
+- [#346573](https://github.com/NixOS/nixpkgs/pull/346573): buckets, a budgeting app, new package (merged)
+- [#407486](https://github.com/NixOS/nixpkgs/pull/407486): buckets, version bump (merged)
 - [#589135](https://github.com/NixOS/nixpkgs/pull/589135): sidfactory2, a C64 music tracker (open)
 
 ## How I work
