@@ -1,7 +1,7 @@
 # Kevin Mogged
 
-Nixpkgs maintainer since December 2024. NixOS on a
-production fleet and on my own machines.
+Nixpkgs maintainer since December 2024. NixOS at work and at home.
+
 
 ## nixpkgs
 
@@ -24,6 +24,5 @@ is on the PRs and the bodies say so.
 
 ## Elsewhere
 
-DevOps at an e-commerce company. NixOS fleet upgrades behind load balancer health checks and staged
-rollouts, CI/CD, Terraform.
+Day job is Senior DevOps at Aperture. I keep the NixOS fleet patched with staged upgrades gated on health checks, and own the CI/CD and Terraform around it.
 
